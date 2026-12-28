@@ -1,0 +1,192 @@
+goos: linux
+goarch: amd64
+pkg: github.com/pequin/wscl
+cpu: Intel(R) Core(TM) i5-4278U CPU @ 2.60GHz
+BenchmarkSend/64B-4   	 6673790	       229.2 ns/op	 279.24 MB/s	      64 B/op	       1 allocs/op
+BenchmarkSend/64B-4   	 2183782	       276.0 ns/op	 231.91 MB/s	      64 B/op	       1 allocs/op
+BenchmarkSend/64B-4   	 2907176	       269.1 ns/op	 237.87 MB/s	      64 B/op	       1 allocs/op
+BenchmarkSend/64B-4   	 2009566	       298.7 ns/op	 214.26 MB/s	      64 B/op	       1 allocs/op
+BenchmarkSend/64B-4   	 2028361	       296.0 ns/op	 216.25 MB/s	      64 B/op	       1 allocs/op
+BenchmarkSend/64B-4   	 1984238	       298.9 ns/op	 214.11 MB/s	      64 B/op	       1 allocs/op
+BenchmarkSend/1KiB-4  	  650611	      1052 ns/op	 973.01 MB/s	    1024 B/op	       1 allocs/op
+BenchmarkSend/1KiB-4  	  852505	       961.6 ns/op	1064.91 MB/s	    1024 B/op	       1 allocs/op
+BenchmarkSend/1KiB-4  	  850232	      1051 ns/op	 974.18 MB/s	    1024 B/op	       1 allocs/op
+BenchmarkSend/1KiB-4  	  724130	      1075 ns/op	 952.68 MB/s	    1024 B/op	       1 allocs/op
+BenchmarkSend/1KiB-4  	  682138	      1004 ns/op	1019.71 MB/s	    1024 B/op	       1 allocs/op
+BenchmarkSend/1KiB-4  	  772274	      1058 ns/op	 968.27 MB/s	    1024 B/op	       1 allocs/op
+BenchmarkSend/64KiB-4 	   42841	     16074 ns/op	4077.21 MB/s	   65538 B/op	       1 allocs/op
+BenchmarkSend/64KiB-4 	   35395	     15167 ns/op	4320.89 MB/s	   65538 B/op	       1 allocs/op
+BenchmarkSend/64KiB-4 	   36699	     14070 ns/op	4657.75 MB/s	   65538 B/op	       1 allocs/op
+BenchmarkSend/64KiB-4 	   42631	     15536 ns/op	4218.22 MB/s	   65538 B/op	       1 allocs/op
+BenchmarkSend/64KiB-4 	   33345	     16134 ns/op	4061.99 MB/s	   65538 B/op	       1 allocs/op
+BenchmarkSend/64KiB-4 	   32230	     17567 ns/op	3730.65 MB/s	   65538 B/op	       1 allocs/op
+BenchmarkOutbound/64B-4         	   85912	      6623 ns/op	   9.66 MB/s
+BenchmarkOutbound/64B-4         	   86012	      6772 ns/op	   9.45 MB/s
+BenchmarkOutbound/64B-4         	   85118	      6724 ns/op	   9.52 MB/s
+BenchmarkOutbound/64B-4         	   84183	      6705 ns/op	   9.54 MB/s
+BenchmarkOutbound/64B-4         	   85950	      6823 ns/op	   9.38 MB/s
+BenchmarkOutbound/64B-4         	   84960	      7018 ns/op	   9.12 MB/s
+BenchmarkOutbound/1KiB-4        	   66609	      8455 ns/op	 121.11 MB/s
+BenchmarkOutbound/1KiB-4        	   84114	      8347 ns/op	 122.67 MB/s
+BenchmarkOutbound/1KiB-4        	   66926	      7900 ns/op	 129.62 MB/s
+BenchmarkOutbound/1KiB-4        	   66818	      8449 ns/op	 121.20 MB/s
+BenchmarkOutbound/1KiB-4        	   68445	      8974 ns/op	 114.11 MB/s
+BenchmarkOutbound/1KiB-4        	   66513	      8010 ns/op	 127.84 MB/s
+BenchmarkOutbound/64KiB-4       	   12921	     44740 ns/op	1464.81 MB/s
+BenchmarkOutbound/64KiB-4       	   13438	     45863 ns/op	1428.94 MB/s
+BenchmarkOutbound/64KiB-4       	   12890	     46848 ns/op	1398.89 MB/s
+BenchmarkOutbound/64KiB-4       	   13852	     44790 ns/op	1463.17 MB/s
+BenchmarkOutbound/64KiB-4       	   12867	     46069 ns/op	1422.56 MB/s
+BenchmarkOutbound/64KiB-4       	   13094	     46107 ns/op	1421.40 MB/s
+BenchmarkOutbound/64B/deflate-4 	   88180	      6814 ns/op	   9.39 MB/s
+BenchmarkOutbound/64B/deflate-4 	   82780	      6620 ns/op	   9.67 MB/s
+BenchmarkOutbound/64B/deflate-4 	   83370	      6835 ns/op	   9.36 MB/s
+BenchmarkOutbound/64B/deflate-4 	   87782	      6994 ns/op	   9.15 MB/s
+BenchmarkOutbound/64B/deflate-4 	   84736	      6776 ns/op	   9.45 MB/s
+BenchmarkOutbound/64B/deflate-4 	   84214	      6795 ns/op	   9.42 MB/s
+BenchmarkOutbound/1KiB/deflate-4         	   43717	     13547 ns/op	  75.59 MB/s
+BenchmarkOutbound/1KiB/deflate-4         	   45802	     13290 ns/op	  77.05 MB/s
+BenchmarkOutbound/1KiB/deflate-4         	   43622	     13256 ns/op	  77.25 MB/s
+BenchmarkOutbound/1KiB/deflate-4         	   45984	     13382 ns/op	  76.52 MB/s
+BenchmarkOutbound/1KiB/deflate-4         	   43455	     13690 ns/op	  74.80 MB/s
+BenchmarkOutbound/1KiB/deflate-4         	   45061	     13247 ns/op	  77.30 MB/s
+BenchmarkOutbound/64KiB/deflate-4        	   15361	     39349 ns/op	1665.49 MB/s
+BenchmarkOutbound/64KiB/deflate-4        	   14436	     40054 ns/op	1636.19 MB/s
+BenchmarkOutbound/64KiB/deflate-4        	   14770	     40285 ns/op	1626.82 MB/s
+BenchmarkOutbound/64KiB/deflate-4        	   14370	     40247 ns/op	1628.35 MB/s
+BenchmarkOutbound/64KiB/deflate-4        	   14259	     41564 ns/op	1576.74 MB/s
+BenchmarkOutbound/64KiB/deflate-4        	   15450	     39925 ns/op	1641.48 MB/s
+BenchmarkInbound/64B-4                   	  516016	       986.6 ns/op	  64.87 MB/s	    2060 B/op	       0 allocs/op
+BenchmarkInbound/64B-4                   	  483451	      1103 ns/op	  58.04 MB/s	    2433 B/op	       0 allocs/op
+BenchmarkInbound/64B-4                   	  528402	      1123 ns/op	  56.97 MB/s	    2379 B/op	       0 allocs/op
+BenchmarkInbound/64B-4                   	  576505	       968.2 ns/op	  66.10 MB/s	    1973 B/op	       0 allocs/op
+BenchmarkInbound/64B-4                   	  527124	       982.1 ns/op	  65.17 MB/s	    1981 B/op	       0 allocs/op
+BenchmarkInbound/64B-4                   	  626385	      1111 ns/op	  57.61 MB/s	    2438 B/op	       0 allocs/op
+BenchmarkInbound/1KiB-4                  	  399591	      1386 ns/op	 738.60 MB/s	    2400 B/op	       0 allocs/op
+BenchmarkInbound/1KiB-4                  	  413751	      1367 ns/op	 749.17 MB/s	    2441 B/op	       0 allocs/op
+BenchmarkInbound/1KiB-4                  	  406886	      1421 ns/op	 720.43 MB/s	    2419 B/op	       0 allocs/op
+BenchmarkInbound/1KiB-4                  	  408963	      1384 ns/op	 740.06 MB/s	    2431 B/op	       0 allocs/op
+BenchmarkInbound/1KiB-4                  	  411580	      1372 ns/op	 746.50 MB/s	    2411 B/op	       0 allocs/op
+BenchmarkInbound/1KiB-4                  	  399454	      1413 ns/op	 724.62 MB/s	    2399 B/op	       0 allocs/op
+BenchmarkInbound/64KiB-4                 	   25294	     54057 ns/op	1212.35 MB/s	     127 B/op	       0 allocs/op
+BenchmarkInbound/64KiB-4                 	   26364	     22462 ns/op	2917.68 MB/s	    1105 B/op	       0 allocs/op
+BenchmarkInbound/64KiB-4                 	   24096	     21627 ns/op	3030.29 MB/s	     382 B/op	       0 allocs/op
+BenchmarkInbound/64KiB-4                 	   26245	     21693 ns/op	3021.05 MB/s	     842 B/op	       0 allocs/op
+BenchmarkInbound/64KiB-4                 	   24042	     83433 ns/op	 785.50 MB/s	     120 B/op	       0 allocs/op
+BenchmarkInbound/64KiB-4                 	   26504	     22106 ns/op	2964.65 MB/s	     495 B/op	       0 allocs/op
+BenchmarkEcho-4                          	   19776	     40803 ns/op	     330 B/op	       6 allocs/op
+BenchmarkEcho-4                          	   10000	     57903 ns/op	     332 B/op	       6 allocs/op
+BenchmarkEcho-4                          	   14667	     41673 ns/op	     331 B/op	       6 allocs/op
+BenchmarkEcho-4                          	   10000	     60552 ns/op	     332 B/op	       6 allocs/op
+BenchmarkEcho-4                          	   10000	     50825 ns/op	     332 B/op	       6 allocs/op
+BenchmarkEcho-4                          	   10000	     52582 ns/op	     332 B/op	       6 allocs/op
+PASS
+ok  	github.com/pequin/wscl	60.391s
+PASS
+ok  	github.com/pequin/wscl/internal/chaos	0.003s
+goos: linux
+goarch: amd64
+pkg: github.com/pequin/wscl/internal/deflate
+cpu: Intel(R) Core(TM) i5-4278U CPU @ 2.60GHz
+BenchmarkCompress/takeover=false-4         	  112234	      5281 ns/op	 204.49 MB/s
+BenchmarkCompress/takeover=false-4         	  102368	      5346 ns/op	 202.02 MB/s
+BenchmarkCompress/takeover=false-4         	  113386	      5276 ns/op	 204.70 MB/s
+BenchmarkCompress/takeover=false-4         	  104751	      5335 ns/op	 202.46 MB/s
+BenchmarkCompress/takeover=false-4         	  113950	      5254 ns/op	 205.54 MB/s
+BenchmarkCompress/takeover=false-4         	  107005	      5349 ns/op	 201.92 MB/s
+BenchmarkCompress/takeover=true-4          	  301692	      1976 ns/op	 546.44 MB/s
+BenchmarkCompress/takeover=true-4          	  301632	      1976 ns/op	 546.50 MB/s
+BenchmarkCompress/takeover=true-4          	  302157	      1976 ns/op	 546.56 MB/s
+BenchmarkCompress/takeover=true-4          	  296942	      1978 ns/op	 546.12 MB/s
+BenchmarkCompress/takeover=true-4          	  302432	      1975 ns/op	 546.87 MB/s
+BenchmarkCompress/takeover=true-4          	  302514	      1990 ns/op	 542.67 MB/s
+BenchmarkDecompress/takeover=false-4       	  298090	      2161 ns/op	 499.69 MB/s
+BenchmarkDecompress/takeover=false-4       	  234747	      2162 ns/op	 499.54 MB/s
+BenchmarkDecompress/takeover=false-4       	  286000	      1999 ns/op	 540.20 MB/s
+BenchmarkDecompress/takeover=false-4       	  272604	      2088 ns/op	 517.27 MB/s
+BenchmarkDecompress/takeover=false-4       	  312231	      2091 ns/op	 516.39 MB/s
+BenchmarkDecompress/takeover=false-4       	  324303	      2191 ns/op	 492.88 MB/s
+BenchmarkDecompress/takeover=true-4        	  162424	      3323 ns/op	 324.98 MB/s
+BenchmarkDecompress/takeover=true-4        	  229112	      3060 ns/op	 352.98 MB/s
+BenchmarkDecompress/takeover=true-4        	  196388	      3275 ns/op	 329.80 MB/s
+BenchmarkDecompress/takeover=true-4        	  196338	      3258 ns/op	 331.51 MB/s
+BenchmarkDecompress/takeover=true-4        	  200880	      3170 ns/op	 340.66 MB/s
+BenchmarkDecompress/takeover=true-4        	  191037	      3151 ns/op	 342.72 MB/s
+PASS
+ok  	github.com/pequin/wscl/internal/deflate	60.958s
+goos: linux
+goarch: amd64
+pkg: github.com/pequin/wscl/internal/frame
+cpu: Intel(R) Core(TM) i5-4278U CPU @ 2.60GHz
+BenchmarkMask/16-4  	73530168	         8.115 ns/op	1971.68 MB/s
+BenchmarkMask/16-4  	73778232	         8.143 ns/op	1964.86 MB/s
+BenchmarkMask/16-4  	74066941	         8.155 ns/op	1961.91 MB/s
+BenchmarkMask/16-4  	74071293	         8.146 ns/op	1964.15 MB/s
+BenchmarkMask/16-4  	73706949	         8.181 ns/op	1955.67 MB/s
+BenchmarkMask/16-4  	74043505	         8.152 ns/op	1962.64 MB/s
+BenchmarkMask/125-4 	31683494	        18.90 ns/op	6612.93 MB/s
+BenchmarkMask/125-4 	31814858	        19.03 ns/op	6568.10 MB/s
+BenchmarkMask/125-4 	31687920	        18.97 ns/op	6590.04 MB/s
+BenchmarkMask/125-4 	31852384	        19.26 ns/op	6489.44 MB/s
+BenchmarkMask/125-4 	31843339	        19.15 ns/op	6526.63 MB/s
+BenchmarkMask/125-4 	31642964	        18.92 ns/op	6605.68 MB/s
+BenchmarkMask/1024-4         	 8944338	        67.13 ns/op	15254.20 MB/s
+BenchmarkMask/1024-4         	 8146416	        67.98 ns/op	15063.90 MB/s
+BenchmarkMask/1024-4         	 8888352	        67.27 ns/op	15223.18 MB/s
+BenchmarkMask/1024-4         	 8931235	        67.06 ns/op	15270.73 MB/s
+BenchmarkMask/1024-4         	 8925736	        67.18 ns/op	15242.91 MB/s
+BenchmarkMask/1024-4         	 8139349	        67.92 ns/op	15077.58 MB/s
+BenchmarkMask/32768-4        	  294801	      2055 ns/op	15948.18 MB/s
+BenchmarkMask/32768-4        	  296511	      2033 ns/op	16119.36 MB/s
+BenchmarkMask/32768-4        	  298408	      2034 ns/op	16111.19 MB/s
+BenchmarkMask/32768-4        	  298486	      2021 ns/op	16216.18 MB/s
+BenchmarkMask/32768-4        	  299079	      2009 ns/op	16309.78 MB/s
+BenchmarkMask/32768-4        	  298580	      2009 ns/op	16307.11 MB/s
+BenchmarkMask/1048576-4      	    7228	     75040 ns/op	13973.61 MB/s
+BenchmarkMask/1048576-4      	    8232	     72223 ns/op	14518.66 MB/s
+BenchmarkMask/1048576-4      	    8196	     72627 ns/op	14437.92 MB/s
+BenchmarkMask/1048576-4      	    7434	     72359 ns/op	14491.33 MB/s
+BenchmarkMask/1048576-4      	    8205	     73117 ns/op	14341.12 MB/s
+BenchmarkMask/1048576-4      	    8305	     72212 ns/op	14520.89 MB/s
+BenchmarkHeader/Append-4     	78751659	         7.651 ns/op
+BenchmarkHeader/Append-4     	79627586	         7.537 ns/op
+BenchmarkHeader/Append-4     	79255934	         7.531 ns/op
+BenchmarkHeader/Append-4     	80022106	         7.537 ns/op
+BenchmarkHeader/Append-4     	79632025	         7.663 ns/op
+BenchmarkHeader/Append-4     	79110856	         7.542 ns/op
+BenchmarkHeader/Decode-4     	32639028	        18.51 ns/op
+BenchmarkHeader/Decode-4     	32735337	        18.50 ns/op
+BenchmarkHeader/Decode-4     	32883086	        18.13 ns/op
+BenchmarkHeader/Decode-4     	32992966	        18.15 ns/op
+BenchmarkHeader/Decode-4     	32955463	        18.13 ns/op
+BenchmarkHeader/Decode-4     	32656472	        18.53 ns/op
+PASS
+ok  	github.com/pequin/wscl/internal/frame	25.068s
+PASS
+ok  	github.com/pequin/wscl/internal/handshake	0.004s
+PASS
+ok  	github.com/pequin/wscl/internal/proxy	0.003s
+goos: linux
+goarch: amd64
+pkg: github.com/pequin/wscl/internal/utf8s
+cpu: Intel(R) Core(TM) i5-4278U CPU @ 2.60GHz
+BenchmarkWrite/cyrillic-4         	   35193	     17056 ns/op	 386.96 MB/s
+BenchmarkWrite/cyrillic-4         	   35162	     17045 ns/op	 387.22 MB/s
+BenchmarkWrite/cyrillic-4         	   35176	     17069 ns/op	 386.67 MB/s
+BenchmarkWrite/cyrillic-4         	   34389	     17163 ns/op	 384.55 MB/s
+BenchmarkWrite/cyrillic-4         	   35204	     17064 ns/op	 386.78 MB/s
+BenchmarkWrite/cyrillic-4         	   33589	     17285 ns/op	 381.83 MB/s
+BenchmarkWrite/mixed-4            	   59767	      9998 ns/op	 495.08 MB/s
+BenchmarkWrite/mixed-4            	   59010	     10036 ns/op	 493.21 MB/s
+BenchmarkWrite/mixed-4            	   56745	     10077 ns/op	 491.22 MB/s
+BenchmarkWrite/mixed-4            	   60050	      9995 ns/op	 495.27 MB/s
+BenchmarkWrite/mixed-4            	   60205	      9973 ns/op	 496.33 MB/s
+BenchmarkWrite/mixed-4            	   57018	     10089 ns/op	 490.65 MB/s
+BenchmarkWrite/ascii-4            	  848821	       716.3 ns/op	5863.21 MB/s
+BenchmarkWrite/ascii-4            	  855954	       707.3 ns/op	5937.99 MB/s
+BenchmarkWrite/ascii-4            	  852583	       702.1 ns/op	5981.82 MB/s
+BenchmarkWrite/ascii-4            	  846670	       705.5 ns/op	5953.02 MB/s
+BenchmarkWrite/ascii-4            	  855111	       701.5 ns/op	5986.82 MB/s
+BenchmarkWrite/ascii-4            	  849379	       710.6 ns/op	5910.17 MB/s
+PASS
+ok  	github.com/pequin/wscl/internal/utf8s	10.731s
